@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+feedparser
+spacy
+streamlit
+requests
+pandas
+scikit-learn
